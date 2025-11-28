@@ -1,0 +1,214 @@
+{
+    "events": [
+        {
+            "id": "fbdd9ed2-3539-4c0b-a566-0bf36bc3a8d7",
+            "name": "Выставка кошек",
+            "date": "2024-06-15T10:00:00",
+            "venue": "Экспоцентр",
+            "total_tickets": 3,
+            "available_tickets": 2,
+            "age_restriction": 0,
+            "tickets": [
+                {
+                    "id": "11134be2-8a43-49b5-b7e1-d8076e54c3c8",
+                    "price": 300,
+                    "is_sold": true,
+                    "event_id": "fbdd9ed2-3539-4c0b-a566-0bf36bc3a8d7"
+                },
+                {
+                    "id": "47fefdf9-ad2b-4d32-b761-982d9ec646ea",
+                    "price": 300,
+                    "is_sold": false,
+                    "event_id": "fbdd9ed2-3539-4c0b-a566-0bf36bc3a8d7"
+                },
+                {
+                    "id": "89b476ed-f9e5-44cc-a877-6559816db54e",
+                    "price": 300,
+                    "is_sold": false,
+                    "event_id": "fbdd9ed2-3539-4c0b-a566-0bf36bc3a8d7"
+                }
+            ]
+        },
+        {
+            "id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017",
+            "name": "Ночной клуб",
+            "date": "2024-07-10T23:00:00",
+            "venue": "Клуб 'Атмосфера'",
+            "total_tickets": 10,
+            "available_tickets": 10,
+            "age_restriction": 18,
+            "tickets": [
+                {
+                    "id": "043779b5-159b-4492-8f51-f938bee86687",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "7ef69d81-ef9b-4375-8b8d-c9691d9230f7",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "f4ea7f23-965c-440e-8ccc-5e05c8b0b4d0",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "46afed71-cdfd-4cca-9f22-588c065238b0",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "36f6a913-669a-4631-b2b6-bc5d1244eeb2",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "f03c199b-851c-4b86-9856-f96d1224c422",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "f27489df-1f6f-47ce-83c8-037e9ab85a3a",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "fab4f279-8c41-4884-a885-56b2d668a251",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "830cf4bf-d826-405f-aa9a-71caf40112a3",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                },
+                {
+                    "id": "41fcaf44-92d1-4ec1-b918-d5b46489eb68",
+                    "price": 800,
+                    "is_sold": false,
+                    "event_id": "45d2cc28-2a69-44f3-be4e-9abdb3c54017"
+                }
+            ]
+        },
+        {
+            "id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31",
+            "name": "Фильм ужасов",
+            "date": "2024-10-31T20:00:00",
+            "venue": "Кинотеатр 'Синема'",
+            "total_tickets": 8,
+            "available_tickets": 8,
+            "age_restriction": 16,
+            "tickets": [
+                {
+                    "id": "b8ad9a5b-7d89-44e3-b8df-f4023c3a6adf",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "7d84ea88-ef67-4dc8-ae36-974493ce4a7b",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "4fb8f131-3508-4ac9-a921-5c4f1824f390",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "5fe2634c-bba5-46fd-ad5d-b844d1f1e2bf",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "394abe16-ee35-42dd-be99-ed83cdd30811",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "1f8e0104-1d90-48ff-bf87-7f1688c907e1",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "0c4668b1-d021-41f8-8232-018efd44e8d9",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                },
+                {
+                    "id": "b206c8fd-903e-4d05-9c57-3ada8b23d35f",
+                    "price": 400,
+                    "is_sold": false,
+                    "event_id": "6d3127f1-fa0c-496e-9652-fb6c69ee2c31"
+                }
+            ]
+        }
+    ],
+    "users": [
+        {
+            "id": "d689ae4f-d30d-46bf-a3f0-7422c2f2a2cf",
+            "name": "Иван Петров",
+            "age": 25,
+            "balance": 1700,
+            "orders": [
+                {
+                    "id": "64d97749-31bf-4a52-8709-ea3fc8658317",
+                    "user_id": "d689ae4f-d30d-46bf-a3f0-7422c2f2a2cf",
+                    "status": "оплачен",
+                    "created_at": "2025-11-28T13:17:50.291150",
+                    "tickets": [
+                        "11134be2-8a43-49b5-b7e1-d8076e54c3c8"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2e728a48-cbbe-4c32-8b4d-a1f4fc656154",
+            "name": "Мария Сидорова",
+            "age": 30,
+            "balance": 1500,
+            "orders": []
+        },
+        {
+            "id": "9ef083c9-c8e1-4fbe-a3b5-d67f30521031",
+            "name": "Алексей Иванов",
+            "age": 16,
+            "balance": 1000,
+            "orders": []
+        },
+        {
+            "id": "73f77cd7-1ce6-4416-a999-6ca9e48acef8",
+            "name": "Елена Козлова",
+            "age": 14,
+            "balance": 500,
+            "orders": []
+        }
+    ],
+    "orders": [
+        {
+            "id": "64d97749-31bf-4a52-8709-ea3fc8658317",
+            "user_id": "d689ae4f-d30d-46bf-a3f0-7422c2f2a2cf",
+            "status": "оплачен",
+            "created_at": "2025-11-28T13:17:50.291150",
+            "tickets": [
+                "11134be2-8a43-49b5-b7e1-d8076e54c3c8"
+            ]
+        }
+    ]
+}
